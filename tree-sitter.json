@@ -1,0 +1,27 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "task",
+      "camelcase": "Task",
+      "scope": "source.task",
+      "path": ".",
+      "file-types": ["task"],
+      "injection-regex": "^task$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Taskwarrior task grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Alexander Brevig",
+        "email": "alexanderbrevig@gmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-task"
+    }
+  }
+}
